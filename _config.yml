@@ -1,3 +1,9 @@
-theme: jekyll-theme-minimal 
+remote_theme: minicomp/ed@main
+plugins:
+  - jekyll-remote-theme
 title: Hugo Sanchez' Homepage
 description: New website
+url: https://hugosanchezlambertt.github.io
+baseurl: ""
+author:
+  name: Hugo Sanchez
