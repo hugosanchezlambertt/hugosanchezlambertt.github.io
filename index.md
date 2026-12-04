@@ -3,4 +3,4 @@ layout: default
 title: Home
 ---
 
-Welcome to my personal website.
+This is my personal website.
