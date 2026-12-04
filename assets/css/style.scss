@@ -1,0 +1,23 @@
+---
+sitemap: false
+---
+
+$main-font: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+$heading-font: sans-serif;
+$regular-font-size: 1.25em;
+$text-color: #454545;
+$heading-color: #404040;
+$link-color: #841212;
+
+@import "ed";
+@import "syntax";
+
+$site-navy: #0b1f3a;
+
+#sidebar {
+  background-color: $site-navy;
+}
+
+.masthead .masthead-title a {
+  color: $site-navy;
+}
