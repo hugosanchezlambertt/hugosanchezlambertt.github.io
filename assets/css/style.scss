@@ -40,3 +40,32 @@ $site-navy: #0b1f3a;
   text-decoration: underline;
   overflow-wrap: anywhere;
 }
+
+.home-intro {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin-bottom: 1.5rem;
+}
+
+.home-portrait {
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.home-intro-text p:first-child {
+  margin-top: 0;
+}
+
+@media (max-width: 36rem) {
+  .home-intro {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .home-portrait {
+    max-width: 9rem;
+  }
+}
