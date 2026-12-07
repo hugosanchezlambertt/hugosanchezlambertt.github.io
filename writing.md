@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Writing
-permalink: /writing/
+title: Research
+permalink: /research/
 ---
 
 {% for post in site.posts %}
