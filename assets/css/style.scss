@@ -21,3 +21,22 @@ $site-navy: #0b1f3a;
 .masthead .masthead-title a {
   color: $site-navy;
 }
+
+#sidebar {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding-top: 1.5rem;
+  overflow-y: auto;
+}
+
+#sidebar .sidebar-contact {
+  margin-top: auto;
+  padding: 1rem;
+}
+
+#sidebar .sidebar-contact a {
+  color: white;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
