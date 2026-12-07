@@ -2,7 +2,7 @@ remote_theme: minicomp/ed@main
 plugins:
   - jekyll-remote-theme
 title: Hugo Sanchez' Homepage
-description: New website
+description: Home
 url: https://hugosanchezlambertt.github.io
 baseurl: ""
 author:
